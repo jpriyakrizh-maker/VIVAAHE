@@ -1,0 +1,78 @@
+:root {
+    --sandal: #F9DCAD;
+    --gs: #F5C485;
+    --mar: #650802;
+    --cu: #C65C1F;
+    --gold: #E58833;
+    --iv: #FCF0D3;
+    --dk: #3d0501;
+    box-sizing: border-box;
+    padding-top: env(safe-area-inset-top, 0px);
+    padding-bottom: env(safe-area-inset-bottom, 0px)
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: env(safe-area-inset-top, 0px)
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0
+}
+
+body {
+    font-family: Poppins, sans-serif;
+    background: var(--iv);
+    color: var(--mar);
+    font-size: 13px;
+    line-height: 1.5;
+    overflow-x: hidden
+}
+
+h1,
+h2,
+h3,
+.sf {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-weight: 500
+}
+
+.w {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 24px;
+    position: relative
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 22px;
+    border-radius: 30px;
+    font: 500 12px Poppins;
+    border: 1.5px solid var(--gold);
+    cursor: pointer;
+    transition: .3s;
+    color: var(--mar)
+}
+
+.g {
+    background: linear-gradient(135deg, var(--gs), var(--gold))
+}
+
+.dk {
+    background: var(--mar);
+    color: var(--iv);
+    border-color: var(--mar)
+}
+
+.ln {
+    color: var(--iv)
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 22px rgba(229, 136, 51, .45)
+}
